@@ -1,0 +1,7 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="80" height="80" rx="15" fill="#ECFBF3"/>
+<circle cx="27" cy="27" r="10" stroke="#07A254" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="27" r="10" stroke="#07A254" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="27" cy="53" r="10" stroke="#07A254" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="53" r="10" stroke="#07A254" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
